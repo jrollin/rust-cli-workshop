@@ -60,7 +60,7 @@ Updating crates.io index
 Add dependency in `cargo.toml`
 ```toml
 [dependencies]
-rand = "0.10.1"
+rand = "0.10.4"
 ```
 
 
@@ -158,7 +158,7 @@ Cargo "features" provide a mechanism to express conditional compilation and opti
 cargo add clap
 
 Updating crates.io index
-Adding clap v4.6.1 to dependencies.
+Adding clap v4.6.10 to dependencies.
      Features:
      + color
      + error-context
@@ -198,7 +198,7 @@ Update dependencies
 
 ```toml
 [dependencies]
-clap = { version = "4.6.1", features = ["derive"] }
+clap = { version = "4.6.10", features = ["derive"] }
 ```
 
 
